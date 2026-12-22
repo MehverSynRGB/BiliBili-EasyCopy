@@ -12,7 +12,8 @@
 // @match               http*://bilibili.com/*
 // @match               http*://www.bilibili.com
 // @match               http*://www.bilibili.com/*
-// @license             Mozilla Public License 2.0; MPL-2.0
+// @license             BSD-3-Clause AND LicenseRef-MITNC-1.0
+// @license^            BSD 3-Clause License AND MIT + NO CLAUDE License (MITNC-1.0)
 // @charset		        UTF-8
 // @homepageURL         https://github.com/MehverSynRGB/BiliBili-EasyCopy
 // @contributionURL     https://github.com/MehverSynRGB/BiliBili-EasyCopy
