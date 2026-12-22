@@ -2,7 +2,7 @@
 // @name                BiliBili-EasyCopy
 // @name:zh-CN          BiliBili-去文本复制水印
 // @namespace           https://github.com/TitanRGB
-// @version             1.2
+// @version             1.3
 // @description         去掉B站专栏中复制文本时的水印，方便复制明确获准的图文内容；禁止未经授权转载、冒名发布及其他侵权行为。
 // @description:zh-CN   去掉B站专栏中复制文本时的水印，方便复制明确获准的图文内容；禁止未经授权转载、冒名发布及其他侵权行为。
 // @author              https://github.com/Mehver

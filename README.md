@@ -1,6 +1,10 @@
 <div align="center">
     <img src="https://github.com/MehverSynRGB/BiliBili-EasyCopy/raw/main/docs/icon/256.png" width="20%"/>
-    <h1>BiliBili-去文本复制水印 <code>v1.2</code></h1>
+    <h1>BiliBili-去文本复制水印 <code>v1.3</code></h1>
+	<p>
+	    <a href='https://opensource.org/license/bsd-3-clause'><img src="https://img.shields.io/badge/License-BSD--3--Clause-blue.svg" alt=""/></a>
+	    <a href='https://github.com/the-shop/mitnc'><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt=""/></a>
+	</p>
 	<p>
         <a href='https://github.com/MehverSynRGB/BiliBili-EasyCopy'><img src="https://img.shields.io/badge/-GitHub-3A3A3A?style=flat&amp;logo=GitHub&amp;logoColor=white" referrerpolicy="no-referrer" alt="GitHub"></a>
 	    <a href='https://greasyfork.org/scripts/464155'><img src="https://img.shields.io/badge/-GreasyFork-670000?style=flat&amp;logo=tampermonkey&amp;logoColor=white" referrerpolicy="no-referrer" alt="GreasyFork"></a>
