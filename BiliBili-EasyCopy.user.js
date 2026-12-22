@@ -17,7 +17,7 @@
 // @charset		        UTF-8
 // @homepageURL         https://github.com/MehverSynRGB/BiliBili-EasyCopy
 // @contributionURL     https://github.com/MehverSynRGB/BiliBili-EasyCopy
-// @copyright           Copyright (c) 2022 Mehver (https://github.com/Mehver). All rights reserved.
+// @copyright           Copyright (c) 2022 Mehver (https://github.com/Mehver) and contributors. All rights reserved.
 // ==/UserScript==
 
 // 仅用于复制权利人明确允许复制的内容；请遵守许可及署名、来源要求，禁止侵权。
